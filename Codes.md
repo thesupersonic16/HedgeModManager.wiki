@@ -1,0 +1,1 @@
+Welcome to the HedgeModManager wiki for codes!
