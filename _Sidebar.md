@@ -1,3 +1,3 @@
 # HMM Wiki
 - Codes
-  - [Getting Started](Codes/Getting%20Started.md)
+  - [Getting Started](https://github.com/thesupersonic16/HedgeModManager/wiki/Getting-Started)
