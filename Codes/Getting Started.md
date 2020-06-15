@@ -59,7 +59,7 @@ The following methods are exposed for reading from a memory address.
 ```csharp
 char[] Read(System.IntPtr address, System.IntPtr count)
 
-T Read<T>(long address) where T : unamaged
+T Read<T>(long address) where T : unmanaged
 T Read<T>(System.IntPtr address) where T : unmanaged
 ```
 
