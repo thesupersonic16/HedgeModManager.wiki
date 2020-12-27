@@ -1,5 +1,5 @@
 # Loading DirectX DLL's
-Because of the nature of the loaders used by Hedge Mod Manager hacks that stub DirectX cannot be loaded directly (Ex. ReShade, SMAA Injector) these hacks must be loaded as a mod.
+Because of the nature of the loaders used by Hedge Mod Manager, hacks that stub DirectX cannot be loaded directly (Ex. ReShade, SMAA Injector) these hacks must be loaded as a mod.
 
 ## Table of Contents
 
@@ -17,7 +17,7 @@ First of all, create a mod from Hedge Mod Manager. On the main application inter
 
 ### Step Two: Filling out details
 ---
-For this step, the following fields have to be filled for the mod to function.
+For this step, the following fields have to be filled.
 - DLL File
 - Title
 
