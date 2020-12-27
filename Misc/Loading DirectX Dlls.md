@@ -2,7 +2,7 @@
 Because of the nature of the loaders used by Hedge Mod Manager hacks that stub DirectX cannot be loaded directly (Ex. ReShade, SMAA Injector) these hacks must be loaded as a mod.
 
 ## Table of Contents
----
+
 - [Step One](#step-one:-creating-the-mod)
 - [Step Two](#step-two:-filling-out-details)
 - [Step Three](#step-three:-setting-up-the-files)
@@ -27,7 +27,7 @@ The title field is used by Hedge Mod Manager to display the mod name, use whatev
 
 After filling out the details the edit page should look somewhat like this:
 
-![image](Images\DxModFillPage.png)
+![image](https://raw.githubusercontent.com/wiki/thesupersonic16/HedgeModManager/Misc/Images/DxModFillPage.png)
 
 Once the details of the mods are filled click "OK".
 
@@ -40,7 +40,7 @@ After creating the mod from Hedge Mod Manager, open the folder containing the mo
 
 After everything is done the mod folder should look like this:
 
-![image](Images\DxFolderImage.png)
+![image](https://raw.githubusercontent.com/wiki/thesupersonic16/HedgeModManager/Misc/Images/DxFolderImage.png)
 
 Now, just enable the mod from Hedge Mod Manager and see if the mod works.
 
