@@ -3,9 +3,9 @@ Because of the nature of the loaders used by Hedge Mod Manager, hacks that stub 
 
 ## Table of Contents
 
-- [Step One](#step-one:-creating-the-mod)
-- [Step Two](#step-two:-filling-out-details)
-- [Step Three](#step-three:-setting-up-the-files)
+- [Step One](#step-one-creating-the-mod)
+- [Step Two](#step-two-filling-out-details)
+- [Step Three](#step-three-setting-up-the-files)
 
 <br>
 
