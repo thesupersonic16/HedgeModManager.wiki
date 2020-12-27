@@ -44,4 +44,4 @@ After everything is done the mod folder should look like this:
 
 Now, just enable the mod from Hedge Mod Manager and see if the mod works.
 
-The mod created from this example can be downloaded [here](Files\ReShade.zip).
+The mod created from this example can be downloaded [here](https://raw.githubusercontent.com/wiki/thesupersonic16/HedgeModManager/Misc/Files/ReShade.zip).
