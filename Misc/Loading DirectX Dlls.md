@@ -7,13 +7,9 @@ Because of the nature of the loaders used by Hedge Mod Manager, hacks that stub 
 - [Step Two](#step-two-filling-out-details)
 - [Step Three](#step-three-setting-up-the-files)
 
-<br>
-
 ### Step One: Creating the mod
 ---
 First of all, create a mod from Hedge Mod Manager. On the main application interface, click on "Add Mod", then on the next window, select "Making one (for developers!)" and click "OK".
-
-<br>
 
 ### Step Two: Filling out details
 ---
@@ -30,8 +26,6 @@ After filling out the details the edit page should look somewhat like this:
 ![image](https://raw.githubusercontent.com/wiki/thesupersonic16/HedgeModManager/Misc/Images/DxModFillPage.png)
 
 Once the details of the mods are filled click "OK".
-
-<br>
 
 ### Step Three: Setting up the files
 ---
