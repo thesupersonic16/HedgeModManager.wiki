@@ -41,7 +41,7 @@ The difference between code and patch are the following.
   - Codes are executed every time a frame is drawn.
 
 - Patch
-  - Patches are executed before any application code is called.
+  - Patches are executed before any application code is called. Note that any writings with a read memory returns zero instead.
 
 ## Optional attributes
 - **by**: The `by` attribute is used by Hedge Mod Manager to display the author of the code.
