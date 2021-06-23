@@ -22,7 +22,7 @@ Mods designed for HedgeModManager needs to come in the form of folders that cont
   - A "wars_patch" folder (for Sonic Forces)
     - All your modified files/folders from the root of Sonic Forces' wars_0.cpk and wars_1.cpk in their raw form.
   - A "musashi_0" folder (for Olympic Games Tokyo 2020)
-    - All your modified files/folders from the root of Olympic Games Tokyo 2020' musashi_0.cpk in their raw form.
+    - All your modified files/folders from the root of Olympic Games Tokyo 2020's musashi_0.cpk in their raw form.
 - A "raw" folder (for Puyo Puyo Tetris 2)
   - All your modified files/folders from the root of Puyo Puyo Tetris 2' raw folder in their raw form.
 
