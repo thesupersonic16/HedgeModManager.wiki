@@ -21,25 +21,23 @@ Mods designed for HedgeModManager needs to come in the form of folders that cont
     - All your modified files/folders from the root of Sonic Lost World's sonic2013_0.cpk in their raw form.
   - A "wars_patch" folder (for Sonic Forces)
     - All your modified files/folders from the root of Sonic Forces' wars_0.cpk and wars_1.cpk in their raw form.
+  - A "musashi_0" folder (for Olympic Games Tokyo 2020)
+    - All your modified files/folders from the root of Olympic Games Tokyo 2020' musashi_0.cpk in their raw form.
 - A "raw" folder (for Puyo Puyo Tetris 2)
   - All your modified files/folders from the root of Puyo Puyo Tetris 2' raw folder in their raw form.
 
 So long as the structure of your mod remains in this way, virtually any file in the game can be modified and released as part of your mod.
 
-As an example, a basic (Modern) Sonic character mod would have a file/folder structure that goes like so:
+As an example, a basic Modern Sonic character mod for Sonic Generations would have a file/folder structure that goes like so:
 - A "mod.ini" file
 - A "disk" folder
-  - A "bb3" folder (Sonic Generations)
+  - A "bb3" folder
     - Sonic.ar.00
     - Sonic.arl
-  - A "sonic2013_patch_0" folder (Sonic Lost World)
-    - Sonic.pac
-    - Sonic.pac.00
-  - A "wars_patch" folder (Sonic Forces)
-    - A "character" folder
-      - Sonic.pac
-      - Sonic.pac.000
-- A "raw" folder (Puyo Puyo Tetris 2)
+
+Alternatively, this is what that kind of mod would look like for Puyo Puyo Tetris 2:
+- A "mod.ini" file
+- A "raw" folder
   - A "ui" folder
     - A "cutin" folder
       - ui_cutin_2p_son.pac
@@ -107,4 +105,3 @@ Typing a "\n" in this value will indicate a new line within the manager, **which
 **URL** The URL of the mod (aka mod homepages/threads/release videos).
 
 There are many other values that can be used in a mod.ini file, many of which are already being used in several mods. So keep an eye out for them in other released mods!
- 
