@@ -14,6 +14,8 @@ This is a small, quick article to help you get started with HMMCodes.
     - [Examples](#examples-1)
 - [Assembly Code Injection](#assembly-code-injection)
   - [Examples](#examples-2)
+- [Signature Scanning](#signature-scanning)
+  - [Example](#example-2)
 
 # Getting Started
 To get started, modify Codes.hmm. If you want your codes to stay after updating them, put them into ExtraCodes.hmm instead.
@@ -130,4 +132,22 @@ WriteAsmHook(@"mov eax, eax
 // string[] overload example
 // The assembled code for this would be called after the original code is done executing.
 WriteAsmHook(hookAddress, HookBehavior.After, "xor eax, eax", "mov eax, eax")
+```
+
+# Signature Scanning
+HMMCodes 1.2 adds support for scanning for code-style patterns.
+
+The following functions are available.
+
+```csharp
+
+// Pattern length must be equal to mask length.
+IntPtr ScanSignature(byte[] pattern, string mask)
+long ScanSignature(string pattern, string mask)
+```
+
+## Example
+```
+// Write a nop where the pattern matches.
+WriteNop(ScanSignature("\xAA\xBB\xCC\x00\xDD\xEE", "xxx?xx"), 1)
 ```
