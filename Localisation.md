@@ -11,7 +11,7 @@ Hedge Mod Manager supports localisation for most of its UI components, this mean
 ## How does the localisation system work
 The localisation system is built using XAML to contain all the strings needed. These files are located in the `HedgeModManager/Languages` folder named preferably with the first two letters of the ISO 639-1 code for the language in lowercase followed by a dash (-) and then the first two letters of the ISO 3166-1 code for the region ending with the file extension of ".xaml". Examples are `en-GB.xaml`, `en-US.xaml`, `zh-CN.xaml` and `es-MX.xaml`
 
-On first start-up Hedge Mod Manger will look at your systems locale and will check if Hedge Mod Manager contains the matching language file, if not, Hedge Mod Manager will scan through its language files for any other files with the matching language but different region, if still not found, Hedge Mod Manager will load in its main language.
+On first start-up Hedge Mod Manager will look at your systems locale and will check if a matching language file can be found. In case one is not found it will scan for the same language from a different region, otherwise it will fall back to the main language.
 
 en-AU (English Australia) is the main language, it is always loaded with the lowest priority. This is so Hedge Mod Manager will fallback to its main language when a string is missing.
 
