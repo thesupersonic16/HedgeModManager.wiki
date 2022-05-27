@@ -6,4 +6,4 @@ Hedge Mod Manager wasn't designed to run on Linux, due to using WPF and targetin
 
 ![Guide](https://github.com/RushingAlien/Bottle-configs/raw/main/hedgemodmangaer%20on%20linux%20guide.png?raw=true)
 
-![The bottle config/preset/recipe](https://github.com/RushingAlien/Bottle-configs/releases/download/First-release/Hedgemodbottle.yml)
+[The bottle config/preset/recipe](https://github.com/RushingAlien/Bottle-configs/releases/download/First-release/Hedgemodbottle.yml)
