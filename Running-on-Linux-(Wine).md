@@ -1,4 +1,4 @@
-# Running on Linux/Steam Deck
+# Running on Linux
 
 Hedge Mod Manager wasn't designed to run on Linux, due to using WPF and targeting Windows games. However, using the latest compile from [GitHub Actions](https://nightly.link/thesupersonic16/HedgeModManager/workflows/build/rewrite/HedgeModManager-Release.zip) alongside Wine or Proton (make sure to use wine/proton tricks with `dotnet48 d3dx9 vcrun2019 d3dcompiler_47`) will allow Hedge Mod Manager to run under Linux.
 
