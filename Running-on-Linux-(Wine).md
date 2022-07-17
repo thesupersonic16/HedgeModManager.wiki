@@ -15,8 +15,8 @@ Afterwards, your mods should be up and running.
 
 If you encounter any issues, please report it in [this issue](https://github.com/thesupersonic16/HedgeModManager/issues/219#issuecomment-1186411445).
 
-# Guide Using Bottles
+# Guide Using Bottles (Linux, Steam Deck)
 
 ![Guide](https://github.com/RushingAlien/Bottle-configs/raw/main/hedgemodmangaer%20on%20linux%20guide.png?raw=true)
 
-[The bottle config/preset/recipe](https://github.com/RushingAlien/Bottle-configs/releases/download/First-release/Hedgemodbottle.yml)
+[The bottle config](https://github.com/RushingAlien/Bottle-configs/releases/download/First-release/Hedgemodbottle.yml)
