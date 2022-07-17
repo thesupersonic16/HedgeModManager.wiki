@@ -13,7 +13,7 @@ Afterwards, your mods should be up and running.
 - We recommend not putting HMM in a game folder, but instead somewhere else within your home folder like `~/HedgeModManager/`. This way, HMM will remember your last selected game. Giving HMM access to your home folder will also allow it to read your Steam configuration files so it can allow game switching within one instance.
 - Sonic Generations mods that use `bb.ini`, `bb2.ini` and `bb3.ini` for file loading will currently not work under Linux.
 
-If you encounter any issues, please report it in [this issue](https://github.com/thesupersonic16/HedgeModManager/issues/219).
+If you encounter any issues, please report it in [this issue](https://github.com/thesupersonic16/HedgeModManager/issues/219#issuecomment-1186411445).
 
 # Guide Using Bottles
 
