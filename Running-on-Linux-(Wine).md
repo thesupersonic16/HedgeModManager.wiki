@@ -21,3 +21,6 @@ If you encounter any issues, please report it in [this issue](https://github.com
 ![Guide](https://github.com/RushingAlien/Bottle-configs/raw/main/hedgemodmangaer%20on%20linux%20guide.png?raw=true)
 
 [The bottle config](https://github.com/RushingAlien/Bottle-configs/releases/download/First-release/Hedgemodbottle.yml)
+
+**NOTE:**
+- If you are using a Steam Deck, you must add a DWORD registry key to `HKEY_CURRENT_USER\SOFTWARE\Microsoft\Avalon.Graphics` called `DisableHWAcceleration`, set to 1. Otherwise, HedgeModManager will crash on launch.
