@@ -1,6 +1,6 @@
 # Running on Linux
 
-Hedge Mod Manager wasn't designed to run on Linux, due to using WPF and targeting Windows games. However, using the latest compile from [GitHub Actions](https://nightly.link/thesupersonic16/HedgeModManager/workflows/build/rewrite/HedgeModManager-Release.zip) alongside Wine or Proton (make sure to use wine/proton tricks with `dotnet48 d3dx9 vcrun2019 d3dcompiler_47`) will allow Hedge Mod Manager to run under Linux.
+Hedge Mod Manager wasn't designed to run on Linux, due to using WPF and targeting Windows games. However, using the [latest version](https://github.com/thesupersonic16/HedgeModManager/releases/latest) alongside Wine or Proton (make sure to use wine/proton tricks with `dotnet48 d3dx9 vcrun2019 d3dcompiler_47`) will allow Hedge Mod Manager to run under Linux.
 
 Once you've set up your mods, in the launch options for the game put this in:
 - `WINEDLLOVERRIDES='d3d9.dll=n,b' %command%` (Sonic Generations, Sonic Lost World)
