@@ -4,7 +4,7 @@ Hedge Mod Manager wasn't designed to run on Linux, due to using WPF and targetin
 
 Once you've set up your mods, in the launch options for the game put this in:
 - `WINEDLLOVERRIDES='d3d9.dll=n,b' %command%` (Sonic Generations, Sonic Lost World)
-- `WINEDLLOVERRIDES='d3d11.dll=n,b' %command%` (Sonic Forces, Olympic Games Tokyo 2020, Puyo Puyo Tetris 2, Sonic Colors Ultimate, Sonic Origins)
+- `WINEDLLOVERRIDES='d3d11.dll=n,b' %command%` (Sonic Forces, Olympic Games Tokyo 2020, Puyo Puyo Tetris 2, Sonic Colors Ultimate, Sonic Origins, Sonic Frontiers)
 
 Afterwards, your mods should be up and running.
 
