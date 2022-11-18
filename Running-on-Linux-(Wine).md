@@ -20,4 +20,6 @@ After setting Hedge Mod Manager up through SteamTinkerLaunch, your mods should b
 
 If you find a mod that requires a certain set of steps to get working correctly (i.e., a specific Winetrick that it needs), please report it to SteamTinkerLaunch.
 
-SteamTinkerLaunch will also set up an Application Menu shortcut so you can launch Hedge Mod Manager without using the command line at all. GameBanana's 1-click Mod Manager button should also be supported.
+SteamTinkerLaunch will also set up an Application Menu shortcut so you can launch Hedge Mod Manager without using the command line at all. GameBanana's 1-click Mod Manager button should also be supported on the Linux Desktop, but may not work on Steam Deck.
+
+If you are having issues with the GameBanana button, copy the button link and pass it as an argument to the `steamtinkerlaunch hmm u` command. Note that some mod archive formats may not be supported such as RAR files. It is therefore recommended to download and install mods manually.
