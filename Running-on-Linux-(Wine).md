@@ -23,3 +23,8 @@ If you find a mod that requires a certain set of steps to get working correctly 
 SteamTinkerLaunch will also set up an Application Menu shortcut so you can launch Hedge Mod Manager without using the command line at all. GameBanana's 1-click Mod Manager button should also be supported on the Linux Desktop, but may not work on Steam Deck.
 
 If you are having issues with the GameBanana button, copy the button link and pass it as an argument to the `steamtinkerlaunch hmm u` command. Note that some mod archive formats may not be supported such as RAR files. It is therefore recommended to download and install mods manually.
+
+## Notes for 64bit games
+If you are trying to mod a 64bit game (e.g., Sonic Frontiers), the game may not boot with the modloader installed. To work around this, you will manually need to put a `mscoree.dll` file into the same folder as your game's exe (which is the same folder that holds the `d3d11.dll` file -- This is the modloader).
+
+If you run into this issue, you can grab a **64bit `mscoree.dll`** file from here:  https://www.dll-files.com/mscoree.dll.html -- Be sure to grab the 64bit version. Version `10.0.14393.0` is the one that has been tested.
