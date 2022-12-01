@@ -52,7 +52,36 @@ The difference between code and patch are the following.
   
   ```csharp
   Code "Example Code" by "Sajid"
-  ``` 
+  ```
+
+- **in**: The `in` attribute is used by Hedge Mod Manager to display the category of the code.
+  <h4>Example</h4>
+  
+  ```csharp
+  Code "Example Code" in "General" by "Hyper"
+  ```
+
+- **does**: The `does` attribute is used by Hedge Mod Manager to display the description of the code.
+  <h4>Single Line Example</h4>
+  
+  ```csharp
+  Code "Example Code" in "General" by "Hyper" does "A code to show examples with."
+  ```
+  <h4>Multi-line Example</h4>
+  
+  ```csharp
+  Code "Example Code" in "General" by "Hyper" does
+  /*
+  A code to show examples with, but also with multiple lines.
+
+  Anything past the first line will be displayed fully in the
+  about window when double-clicking a code.
+
+  You can also resize the description box in the UI to fit the
+  whole description, or double-click the splitter to resize it
+  automatically to fit all the text.
+  */
+  ```
 
 # Memory
 
