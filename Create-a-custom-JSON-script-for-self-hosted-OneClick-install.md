@@ -62,7 +62,7 @@ TODO
 "images":
 [
   "https://example.com/oneclick/images/1.png",
-  "https://example.com/oneclick/image/2.png"
+  "https://example.com/oneclick/images/2.png"
 ],
 //If you have a ssl certificate or Cloudflare for your protection, use the port of the site recommend them to be 7z or zip
 "download":
