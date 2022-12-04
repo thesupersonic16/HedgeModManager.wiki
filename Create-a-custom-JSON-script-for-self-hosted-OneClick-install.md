@@ -17,7 +17,18 @@
 
 # Tutorial
 
-TODO
+### Manual
+
+If you don't have any hosting at all I fully recommend using GitHub for all the assets of the mod hosting and also recommend all files names to be a minimum of 10 characters. In general, is kind of easy if you use my Template Code below as it has all the info you need on how to make it you can remove and add stuff to it was made to be idiot proof as possible. 
+All you need to do is to only care about game, name, Description, authors, images and download. 
+Each one has comments about what its dose. If you need help with HTML syntaxes this is a good place to find everything about it but for beginners if you start a syntax you have to end it with the same syntax but add an / near the syntax example ```<b>This will be a bold text</b>```. 
+Archive your mods using 7z or zip so the mod loader can unzip it without any problems. 
+
+If you find any problems, contact me on discord over at Wingzzzzy#2100 and I will try to help you out.
+
+### Automatic
+
+To be made but it will be a site with step by step what to place in it and at the end it will download a Json file.
 
 # Template Code
 ```
@@ -32,7 +43,7 @@ TODO
 //The Title
 "name":
  "JSON file Template",
-//It works with HTML syntax but not with iframes
+//It works with HTML syntax but not with iframes or anything that needs to render from a link like images or videos.
 "description":
  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
 //You can have more than one author with titles and links
