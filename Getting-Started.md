@@ -89,7 +89,7 @@ The difference between code and patch are the following.
 The following methods are exposed for reading from a memory address.
 
 ```csharp
-char[] Read(System.IntPtr address, System.IntPtr count)
+char[] Read(System.IntPtr address, System.IntPtr count);
 
 T Read<T>(long address) where T : unmanaged
 T Read<T>(System.IntPtr address) where T : unmanaged
@@ -136,18 +136,26 @@ HMMCodes provides functions for assembling x86 or x86-64 code at runtime and inj
 The following functions are used for hooking assembly code.
 
 ```csharp
-// Instructions: The instructions to assemble.
-// address: The address to insert the hook at
-// behavior: The behavior of the hooked code
-//// HookBehavior.Before: Call the hooked code before the original code is done.
-//// HookBehavior.After: Call the hooked code after the original code is done (default).
-//// HookBehavior.Replace: Completely get rid of the original code. 
-void WriteAsmHook(string instructions, long address, HookBehavior behavior)
-void WriteAsmHook(long address, HookBehavior behavior, params string[] instructions)
+// instructions:         The instructions to assemble.
+// address:              The address to insert the hook at
+// behavior (optional):  The behavior of the hooked code (see HookBehavior enum below).
+// parameter (optional): The execution mode of the hooked code (see HookParameter enum below).
+void WriteAsmHook(string instructions, long address, HookBehavior behavior, HookParameter parameter);
+void WriteAsmHook(long address, HookBehavior behavior, params string[] instructions);
 
+// HookBehavior.Before:  Write a jump/call to the custom code before the original code is done.
+// HookBehavior.After:   Write a jump/call the custom code after the original code is done (default).
+// HookBehavior.Replace: Write a jump/call over the original code, replacing it entirely.
 public enum HookBehavior
 {
     Before, After, Replace
+}
+
+// HookParameter.Jump: Jump to the custom code (default).
+// HookParameter.Call: Call the custom code as its own function.
+public enum HookParameter
+{
+    Jump, Call
 }
 ```
 
@@ -160,7 +168,7 @@ WriteAsmHook(@"mov eax, eax
 
 // string[] overload example
 // The assembled code for this would be called after the original code is done executing.
-WriteAsmHook(hookAddress, HookBehavior.After, "xor eax, eax", "mov eax, eax")
+WriteAsmHook(hookAddress, HookBehavior.After, "xor eax, eax", "mov eax, eax");
 ```
 
 # Signature Scanning
@@ -171,12 +179,12 @@ The following functions are available.
 ```csharp
 
 // Pattern length must be equal to mask length.
-IntPtr ScanSignature(byte[] pattern, string mask)
-long ScanSignature(string pattern, string mask)
+IntPtr ScanSignature(byte[] pattern, string mask);
+long ScanSignature(string pattern, string mask);
 ```
 
 ## Example
 ```csharp
 // Write a nop where the pattern matches.
-WriteNop(ScanSignature("\xAA\xBB\xCC\x00\xDD\xEE", "xxx?xx"), 1)
+WriteNop(ScanSignature("\xAA\xBB\xCC\x00\xDD\xEE", "xxx?xx"), 1);
 ```
