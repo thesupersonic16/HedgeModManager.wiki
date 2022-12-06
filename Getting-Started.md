@@ -176,7 +176,7 @@ long ScanSignature(string pattern, string mask)
 ```
 
 ## Example
-```
+```csharp
 // Write a nop where the pattern matches.
 WriteNop(ScanSignature("\xAA\xBB\xCC\x00\xDD\xEE", "xxx?xx"), 1)
 ```
