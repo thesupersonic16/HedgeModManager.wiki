@@ -144,7 +144,7 @@ void WriteAsmHook(string instructions, long address, HookBehavior behavior, Hook
 void WriteAsmHook(long address, HookBehavior behavior, params string[] instructions);
 
 // HookBehavior.Before:  Write a jump/call to the custom code before the original code is done.
-// HookBehavior.After:   Write a jump/call the custom code after the original code is done (default).
+// HookBehavior.After:   Write a jump/call to the custom code after the original code is done (default).
 // HookBehavior.Replace: Write a jump/call over the original code, replacing it entirely.
 public enum HookBehavior
 {
