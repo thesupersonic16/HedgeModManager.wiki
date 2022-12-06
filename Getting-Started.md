@@ -159,6 +159,11 @@ public enum HookParameter
 }
 ```
 
+A hook will replace an instruction at the starting address with a `jmp`/`call` instruction (depending on `HookParameter`) to the custom code in memory. Please be wary of the length of this instruction when using hooks to ensure the original code will still be valid once jumped back into.
+
+- x86 (32-bit) jumps are 5 bytes long.
+- x86-64 (64-bit) jumps are 14 bytes long.
+
 ## Examples
 
 ```csharp
