@@ -28,3 +28,7 @@ If you are having issues with the GameBanana button, copy the button link and pa
 If you are trying to mod a 64bit game (e.g., Sonic Frontiers), the game may not boot with the modloader installed. To work around this, you will manually need to put a `mscoree.dll` file into the same folder as your game's exe (which is the same folder that holds the `d3d11.dll` file -- This is the modloader).
 
 If you run into this issue, you can grab a **64bit `mscoree.dll`** file from here:  https://www.dll-files.com/mscoree.dll.html -- Be sure to grab the 64bit version. Version `10.0.14393.0` is the one that has been tested.
+
+If 64bit games continue to fail to boot with the modloader, you may need to start with a clean prefix for that game and install dotnet48 using Proton 5.0. You can do this by downloading Proton 5.0 from Steam (from Desktop Mode on Steam Deck) and then selecting Proton 5.0 as your Hedge Mod Manager Proton version from SteamTinkerLaunch. Then you can run Hedge Mod Manager.
+
+Alternatively, there is a guide on how to do this using [Protontricks](https://github.com/thesupersonic16/HedgeModManager/issues/219#issuecomment-1363093591) on Steam Deck.
