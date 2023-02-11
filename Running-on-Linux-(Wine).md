@@ -2,7 +2,7 @@
 
 Hedge Mod Manager wasn't designed to run on Linux, due to using WPF and targeting Windows games. However, using [SteamTinkerLaunch](https://github.com/thesupersonic16/HedgeModManager/issues/219#issuecomment-1312238594) will allow you to get Hedge Mod Manager running under Linux. Currently, Hedge Mod Manager support is only available in SteamTinkerLaunch git.
 
-Linux Gaming Central did a writeup on getting Hedge Mod Manager up and running with SteamTinkerLaunch over on their blog: https://linuxgamingcentral.com/posts/sonic-frontiers-modding-guide/
+Linux Gaming Central did a writeup on getting Hedge Mod Manager up and running with SteamTinkerLaunch over on their blog: https://linuxgamingcentral.com/posts/updated-sonic-frontiers-steam-deck-modding-guide/
 
 ## Requirements
 ### Linux Desktop
