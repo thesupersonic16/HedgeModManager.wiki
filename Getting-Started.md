@@ -1,4 +1,4 @@
-This is a small, quick article to help you get started with HMM Codes.
+This is a small, quick article to help you get started with HMMCodes.
 
 # Table of Contents
 - [Getting Started](#getting-started)
@@ -21,7 +21,7 @@ This is a small, quick article to help you get started with HMM Codes.
 To get started, create a file called `ExtraCodes.hmm` in the mods directory. This is required as it'll prevent your codes from being wiped out every time you go and update codes in HMM.
 
 # Creating a code
-HMM codes start with an identifier for whether the program is a code or a patch.  
+HMMCodes start with an identifier for whether the program is a code or a patch.  
 The identifiers are the following.
 ```
 Code
