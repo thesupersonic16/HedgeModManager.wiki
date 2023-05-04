@@ -18,10 +18,10 @@ This is a small, quick article to help you get started with HMMCodes.
   - [Example](#example-2)
 
 # Getting Started
-To get started, modify Codes.hmm. If you want your codes to stay after updating them, put them into ExtraCodes.hmm instead.
+To get started, create a file called `ExtraCodes.hmm` in the mods directory.
 
 # Creating a code
-HMMCodes start with an identifier for whether the program is a code or a patch.  
+HMM codes start with an identifier for whether the program is a code or a patch.  
 The identifiers are the following.
 ```
 Code
