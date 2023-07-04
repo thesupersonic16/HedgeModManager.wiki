@@ -1,4 +1,9 @@
-# Running on Linux
+### NOTE: There has been reports of SteamTinkerLaunch not working, please use the Bottles method instead. If you have any questions please post it in [#219](https://github.com/thesupersonic16/HedgeModManager/issues/219).
+
+# Guide Using Bottles
+The guide for using bottles can be found over here: [Running on Linux](https://github.com/thesupersonic16/HedgeModManager/wiki/Running-on-Linux) (Incomplete)
+
+# Guide Using SteamTinkerLaunch
 
 Hedge Mod Manager wasn't designed to run on Linux, due to using WPF and targeting Windows games. However, using [SteamTinkerLaunch](https://github.com/thesupersonic16/HedgeModManager/issues/219#issuecomment-1312238594) will allow you to get Hedge Mod Manager running under Linux. Currently, Hedge Mod Manager support is only available in SteamTinkerLaunch git.
 
@@ -33,13 +38,8 @@ If 64bit games continue to fail to boot with the modloader, you may need to star
 
 Alternatively, there is a guide on how to do this using [Protontricks](https://github.com/thesupersonic16/HedgeModManager/issues/219#issuecomment-1363093591) on Steam Deck.
 
-# Guide Using Bottles (Linux, Steam Deck)
-At this moment the Bottles script can be found in [this comment](https://github.com/thesupersonic16/HedgeModManager/issues/219#issuecomment-1193167222).
 
-**NOTE:**
-- If you are using a Steam Deck, you must add a DWORD registry key to `HKEY_CURRENT_USER\SOFTWARE\Microsoft\Avalon.Graphics` called `DisableHWAcceleration`, set to 1. Otherwise, HedgeModManager will crash on launch.
-
-___
+# Guide Using Bottles (OLD)
 
 **NOTE: The guide below is outdated, while it may still work, you will need to enable home permissions within flatseal to allow games to be detected**
 ![Guide](https://github.com/RushingAlien/Bottle-configs/raw/main/hedgemodmangaer%20on%20linux%20guide.png?raw=true)
