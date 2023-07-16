@@ -12,6 +12,7 @@
   - [Method 1: Using protontricks](#method-1-using-protontricks)
   - [Method 2: Symlinking Hedge Mod Manager dependencies](#method-2-symlinking-hedge-mod-manager-dependencies)
   - [Method 3: Extracting dependencies from an archive](#method-3-extracting-dependencies-from-an-archive)
+- [Setting up launch options](#setting-up-launch-options)
 - [Troubleshooting](#troubleshooting)
 
 ## Introduction
@@ -93,6 +94,13 @@ Steps:
 3. Download the archive and extract the `windows` folder into the `drive_c` folder in the prefix
 
 TODO: Check if step 2 is needed.
+
+## Setting up launch options
+You will need to set up launch options in order for the mod loader to be picked up by Proton.
+1. Right click the game on Steam.
+2. Select Properties -> Launch Options.
+3. For Generations/Lost World, enter `WINEDLLOVERRIDES='dinput8.dll=n,b' %command%` as the command.
+4. For Forces/PPT2/SCU/Frontiers, enter `WINEDLLOVERRIDES='d3d11.dll=n,b' %command%` as the command.
 
 ## Troubleshooting
 Hope you solve your issue.
