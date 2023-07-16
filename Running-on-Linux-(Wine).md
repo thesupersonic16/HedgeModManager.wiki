@@ -16,6 +16,13 @@ On Linux Desktop this **requires Winetricks 20220411-next** or higher. You can c
 ### Steam Deck
 On Steam Deck, no extra steps should be required. SteamTinkerLaunch will download and install Winetricks for you for any application that needs it, including Hedge Mod Manager.
 
+### Both
+You will need to set up launch options in order for the mod loader to be picked up by Proton.
+1. Right click the game on Steam.
+2. Select Properties -> Launch Options.
+3. For Generations/Lost World, enter `WINEDLLOVERRIDES='dinput8.dll=n,b' %command%` as the command.
+4. For Forces/PPT2/SCU/Frontiers, enter `WINEDLLOVERRIDES='d3d11.dll=n,b' %command%` as the command.
+
 ## Features
 After setting Hedge Mod Manager up through SteamTinkerLaunch, your mods should be up and running! SteamTinkerLaunch will automatically install the needed tweaks to get your games working, including the required `dotnet48` for all supported 64bit games. Currently, SteamTinkerLaunch will automatically configure the following mods:
 
