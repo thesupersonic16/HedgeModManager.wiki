@@ -1,3 +1,5 @@
+### NOTE: If you have any questions please post it in [#219](https://github.com/thesupersonic16/HedgeModManager/issues/219).
+
 # Guide Using Bottles
 The guide for using bottles can be found over here: [Running on Linux](https://github.com/thesupersonic16/HedgeModManager/wiki/Running-on-Linux) (Incomplete)
 
