@@ -20,6 +20,8 @@ This is a small, quick article to help you get started with HMMCodes.
 # Getting Started
 To get started, create a file called `ExtraCodes.hmm` in the mods directory. This is recommended as using `Codes.hmm` will cause your codes to be wiped out every time you go and update codes in HMM.
 
+HedgeModManager will also read codes from files in `Mods/.hedgemm/work/Codes` where the files have `.hmm` extension.
+
 # Creating a code
 HMMCodes start with an identifier for whether the program is a code or a patch.  
 The identifiers are the following.
