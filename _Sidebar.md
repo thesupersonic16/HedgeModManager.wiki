@@ -4,7 +4,7 @@
   - [Basic Mod File Structure](https://github.com/thesupersonic16/HedgeModManager/wiki/Basic-Mod-File-Structure)
   - [Setup Mod Updates](https://github.com/thesupersonic16/HedgeModManager/wiki/Setup-Mod-Updates)
 - Codes
-  - [Getting Started](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started)
+  - [Getting Started](https://github.com/hedge-dev/HMMCodes/wiki/Codes#getting-started)
 - Misc
   - [Loading DirectX DLL's](https://github.com/thesupersonic16/HedgeModManager/wiki/Loading-DirectX-Dlls)
   - [Running on Linux (Wine)](https://github.com/thesupersonic16/HedgeModManager/wiki/Running-on-Linux-(Wine))
