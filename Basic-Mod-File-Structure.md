@@ -93,7 +93,7 @@ IncludeDir0="." ; Will match to "mods/<MOD NAME>/"
 IncludeDirCount=1 ; Amount of includes, if unsure keep at 1
 ```
 
-**Depends#** Specifies a dependency required for the mod. The formatting is `ID|Mod Name|Mod URL`. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
+**Depends#** Specifies a dependency required for the mod. The formatting is `ID|Mod Name|Mod URL|Version`. Version can be omitted if the mod doesn't require a specific version of a dependency. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
 Example:
 ```ini
 Depends0="A979D4|Direct3D 9 Ex|https://gamebanana.com/mods/50770|"
