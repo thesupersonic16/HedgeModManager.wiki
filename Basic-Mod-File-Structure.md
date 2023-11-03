@@ -53,33 +53,28 @@ The version of the format used in the HedgeModManager is a variation on the form
 Here's a mod.ini from a Sonic Generations mod by PTKickass:
 ```ini
 [Main]
-UpdateServer="https://raw.githubusercontent.com/PTKickass/ModUpdates/master/SonicGenerations/SonicUnleashedHUD/"
+UpdateServer="https://raw.githubusercontent.com/PTKay/ModUpdates/master/SonicGenerations/SonicUnleashedHUD/"
+SaveFile=""
+ID="ptkickass.sonicgenerations.unleashedhud"
 IncludeDir0="."
 IncludeDirCount=1
+DependsCount=0
 DLLFile="UnleashedHUD.dll"
+CodeFile="UnleashedHUD.hmm"
+ConfigSchemaFile="UnleashedHUD.json"
 
 [Desc]
+Author="PTKay, Skyth, brianuuu"
 Title="Sonic Unleashed HUD"
-Description="A Sonic Generations mod that partially ports the Sonic Unleashed HUD"
-Version="1.3.2"
+Version="2.2.0"
+AuthorURL="https://www.youtube.com/@PTKay_"
 Date="2020/02/20"
-Author="PTKickass"
-AuthorURL="https://www.youtube.com/user/ENPTKickass"
+Description="A Sonic Generations mod that partially ports the Sonic Unleashed HUD"
 ```
 
 The following is a list of the most important values that can be used in a mod.ini file:
 
 ### Main
-
-**IncludeDir?** Specifies which folders the mod loader will load for your mod. The base of the path is your mod folder. For most mods this must point to the folder with the `disk` folder. If it's the root of your mod folder **YOU MUST USE** `.` like `IncludeDir0="."` as for example. Getting this wrong will result your mod **NOT** loading. (`?` is a Zero-based Number)
-Example:
-```ini
-[Main]
-IncludeDir0="." ; Will match to "mods/<MOD NAME>/"
-IncludeDirCount=1 ; Amount of includes, if unsure keep at 1
-```
-
-**IncludeDirCount** Specifies how many folders will be included with your mod.
 
 **UpdateServer** A URL to a directory on a HTTP or HTTPS server containing a mod_version.ini and mod_files.txt file using the SonicGMI update format.
 Example:
@@ -87,9 +82,32 @@ Example:
 UpdateServer="https://raw.githubusercontent.com/PTKickass/ModUpdates/master/SonicGenerations/SonicUnleashedHUD/"
 ```
 
-**DLLFile** A path to the mod's DLL file. Only use this if the mod contains a dll file. If not remove this line.
+**SaveFile** A path to a save file or to where you want the file save to be located. This is recommended to be used if the mod needs a curtain progress or if the mod risks breaking save files.
 
-**SaveFile** A path to a save file or to where you want the file save to be located. This only works if save redirection is enabled, and is recommended to be used if the mod needs a curtain progress or if the mod risks breaking save files.
+**ID** A unique identifier for your mod. If one doesn't exist, then Hedge Mod Manager will generate one for you. This is used for identification with certain codes (via the `HMM` library) and for dependencies, so it's recommended to not change it once it has been set.
+
+**IncludeDir#** Specifies which folders the mod loader will load for your mod. The base of the path is your mod folder. For most mods this must point to the folder with the `disk` folder. If it's the root of your mod folder **YOU MUST USE** `.` like `IncludeDir0="."` as for example. Getting this wrong will result your mod **NOT** loading. This uses zero-index numbering, so the first one is `IncludeDir0` as opposed to `IncludeDir1`.
+Example:
+```ini
+IncludeDir0="." ; Will match to "mods/<MOD NAME>/"
+IncludeDirCount=1 ; Amount of includes, if unsure keep at 1
+```
+
+**Depends#** Specifies a dependency required for the mod. The formatting is `ID|Mod Name|Mod URL`. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
+Example:
+```ini
+Depends0="A979D4|Direct3D 9 Ex|https://gamebanana.com/mods/50770|"
+Depends1="FF125998|Better FxPipeline|https://gamebanana.com/mods/50765|"
+DependsCount=2
+```
+
+**DependsCount** Specifies how many dependencies that the mod requires.
+
+**DLLFile** A path to the mod's DLL file. You can use multiple by separating it with a comma. Only use this if the mod contains a dll file.
+
+**CodeFile** A path to the mod's HMM file. You can use multiple by separating it with a comma. Only use this if the mod contains a hmm file.
+
+**ConfigSchemaFile** A path to the mod's config schema file. This allows you to configure the mod straight from Hedge Mod Manager. Only use this if the mod has configuration support.
 
 ### Desc
 
