@@ -50,7 +50,7 @@ The mod.ini file is a mod configuration file that details all the information ab
 
 The version of the format used in the Hedge Mod Manager is a variation on the format used in SLWModLoader and SonicGMI, with some minor changes/additions here and there.
 
-Here's a mod.ini from a Sonic Generations mod by PTKickass:
+Here's a mod.ini from a Sonic Generations mod by PTKay:
 ```ini
 [Main]
 UpdateServer="https://raw.githubusercontent.com/PTKay/ModUpdates/master/SonicGenerations/SonicUnleashedHUD/"
