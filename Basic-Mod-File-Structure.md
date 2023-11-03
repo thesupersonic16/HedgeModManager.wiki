@@ -93,6 +93,8 @@ IncludeDir0="." ; Will match to "mods/<MOD NAME>/"
 IncludeDirCount=1 ; Amount of includes, if unsure keep at 1
 ```
 
+**IncludeDirCount** Specifies how many folders will be included with your mod.
+
 **Depends#** Specifies a dependency required for the mod. The formatting is `ID|Mod Name|Version|Mod URL|`. Version can be omitted if the mod doesn't require a specific version of a dependency. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
 Example:
 ```ini
