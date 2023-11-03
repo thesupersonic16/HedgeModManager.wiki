@@ -1,4 +1,4 @@
-This page will describe some useful information on the mod format for HedgeModManager.
+This page will describe some useful information on the mod format for Hedge Mod Manager.
 
 # Table of Contents
 - [The mod file structure](#the-mod-file-structure)
@@ -7,7 +7,7 @@ This page will describe some useful information on the mod format for HedgeModMa
   - [Desc](#desc)
 
 ### The mod file structure
-Mods designed for HedgeModManager needs to come in the form of folders that contain the following:
+Mods designed for Hedge Mod Manager needs to come in the form of folders that contain the following:
 
 - A "mod.ini" file (a file which describes your mod, as well as all it's various details).
 - A "disk" folder
@@ -48,7 +48,7 @@ Alternatively, this is what that kind of mod would look like for Puyo Puyo Tetri
 ### The mod.ini file
 The mod.ini file is a mod configuration file that details all the information about your mod, as well as how CPKREDIR should load the mod.
 
-The version of the format used in the HedgeModManager is a variation on the format used in SLWModLoader and SonicGMI, with some minor changes/additions here and there.
+The version of the format used in the Hedge Mod Manager is a variation on the format used in SLWModLoader and SonicGMI, with some minor changes/additions here and there.
 
 Here's a mod.ini from a Sonic Generations mod by PTKickass:
 ```ini
@@ -95,7 +95,7 @@ IncludeDirCount=1 ; Amount of includes, if unsure keep at 1
 
 **IncludeDirCount** Specifies how many folders will be included with your mod.
 
-**Depends#** Specifies a dependency required for the mod. The formatting is `ID|Mod Name|Version|Mod URL|`. Version can be omitted if the mod doesn't require a specific version of a dependency. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
+**Depends#** Specifies a dependency required for the mod. The formatting is `ID|Mod Name|Version|Mod URL`. Version can be omitted if the mod doesn't require a specific version of a dependency. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
 Example:
 ```ini
 Depends0="A979D4|Direct3D 9 Ex|https://gamebanana.com/mods/50770|"
