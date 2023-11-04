@@ -12,23 +12,23 @@ This page will describe some useful information on the mod format for Hedge Mod 
 ## Mod file structure
 Mods designed for Hedge Mod Manager need to come in the form of folders that contain the following:
 
-- **A "`mod.ini`" file** _(a file that describes your mod, as well as all its various details)._
-- **A "`disk`" folder**
-  - **A "`bb`" folder** _(for Sonic Generations)_
+- **A `mod.ini` file** _(a file that describes your mod, as well as all its various details)._
+- **A `disk` folder**
+  - **A `bb` folder** _(for Sonic Generations)_
     - All your modified files/folders from the root of Sonic Generations' bb.cpk in their raw form.
-  - **A "`bb2`" folder** _(for Sonic Generations)_
+  - **A `bb2` folder** _(for Sonic Generations)_
     - All your modified files/folders from the root of Sonic Generations' bb2.cpk in their raw form.
-  - **A "`bb3`" folder** _(for Sonic Generations)_
+  - **A `bb3` folder** _(for Sonic Generations)_
     - All your modified files/folders from the root of Sonic Generations' bb3.cpk in their raw form.
-  - **A "`sonic2013_patch_0`" folder** _(for Sonic Lost World)_
+  - **A `sonic2013_patch_0` folder** _(for Sonic Lost World)_
     - All your modified files/folders from the root of Sonic Lost World's sonic2013_0.cpk in their raw form.
-  - **A "`wars_patch`" folder** _(for Sonic Forces)_
+  - **A `wars_patch` folder** _(for Sonic Forces)_
     - All your modified files/folders from the root of Sonic Forces' wars_0.cpk and wars_1.cpk in their raw form.
-  - **A "`musashi_0`" folder** _(for Olympic Games Tokyo 2020)_
+  - **A `musashi_0` folder** _(for Olympic Games Tokyo 2020)_
     - All your modified files/folders from the root of Olympic Games Tokyo 2020's musashi_0.cpk in their raw form.
-- **A "`raw`" folder** _(for Puyo Puyo Tetris 2, Sonic Origins, and Sonic Frontiers)_
+- **A `raw` folder** _(for Puyo Puyo Tetris 2, Sonic Origins, and Sonic Frontiers)_
   - All your modified files/folders from the root of the raw folder in their raw form.
-- **A "`Sonic1/2/3k/CDu`" folder** _(for Sonic Origins)_
+- **A `Sonic1/2/3k/CDu` folder** _(for Sonic Origins)_
   - All your modified files/folders from the RSDK file of the respective game in their raw form.
 
 So long as the structure of your mod remains in this format, virtually any file in the game can be modified and released as part of your mod.
