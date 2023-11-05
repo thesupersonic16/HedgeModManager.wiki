@@ -6,7 +6,6 @@
 - Codes
   - [Getting Started](https://github.com/hedge-dev/HMMCodes/wiki/Codes#getting-started)
 - Misc
-  - [Loading DirectX DLL's](https://github.com/thesupersonic16/HedgeModManager/wiki/Loading-DirectX-Dlls)
   - [Running on Linux (Wine)](https://github.com/thesupersonic16/HedgeModManager/wiki/Running-on-Linux-(Wine))
   - [Localisation](https://github.com/thesupersonic16/HedgeModManager/wiki/Localisation)
   - [Custom OneClick install Setup](https://github.com/thesupersonic16/HedgeModManager/wiki/Create-a-custom-JSON-script-for-self-hosted-OneClick-install)
