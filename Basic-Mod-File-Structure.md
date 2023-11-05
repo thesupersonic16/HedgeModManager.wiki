@@ -128,7 +128,8 @@ Description="A Sonic Generations mod that partially ports the Sonic Unleashed HU
 <details>
 <summary><i>Click here to expand...</i></summary>
 
-  **`UpdateServer`** - A URL to a directory on an HTTP or HTTPS server containing a mod_version.ini and mod_files.txt file using the SonicGMI update format.
+  **`UpdateServer`** - A URL to a directory on an HTTP or HTTPS server containing a mod_version.ini and mod_files.txt file using the [SonicGMI update format](https://github.com/thesupersonic16/HedgeModManager/wiki/Setup-Mod-Updates).
+
 Example:
   ```ini
   UpdateServer="https://raw.githubusercontent.com/PTKickass/ModUpdates/master/SonicGenerations/SonicUnleashedHUD/"
@@ -139,6 +140,7 @@ Example:
 **`ID`** - A unique identifier for your mod. If one doesn't exist, Hedge Mod Manager will generate one for you. This is used for identification with certain codes _(via the HMM library)_ and for dependencies, so it's recommended to not change it once it has been set.
 
 **IncludeDir#** Specifies which folders the mod loader will load for your mod. The base of the path is your mod folder. For most mods, this must point to the folder with the `disk` folder. If it's the root of your mod folder **YOU MUST USE** `.` like `IncludeDir0="."` for example. Getting this wrong will result in your mod **NOT** loading. This uses zero-index numbering, so the first one is `IncludeDir0` as opposed to `IncludeDir1`.
+
 Example:
 ```ini
 IncludeDir0="." ;Will match to "mods/<MOD NAME>/"
@@ -148,6 +150,7 @@ IncludeDirCount=1 ;Amount of includes, if unsure keep at 1
 **`IncludeDirCount`** - Specifies how many folders will be included with your mod.
 
 **Depends#** Specifies a dependency required for the mod. The formatting is `ID|Mod Name|Version|Mod URL`. The `version` can be omitted if the mod doesn't require a specific version of a dependency. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
+
 Example:
 ```ini
 Depends0="A979D4|Direct3D 9 Ex|https://gamebanana.com/mods/50770|"
