@@ -99,8 +99,7 @@ TODO: Check if step 2 is needed.
 You will need to set up launch options in order for the mod loader to be picked up by Proton.
 1. Right click the game on Steam.
 2. Select Properties -> Launch Options.
-3. For Generations/Lost World, enter `WINEDLLOVERRIDES='dinput8.dll=n,b' %command%` as the command.
-4. For Forces/PPT2/SCU/Frontiers, enter `WINEDLLOVERRIDES='d3d11.dll=n,b' %command%` as the command.
+3. Enter `WINEDLLOVERRIDES='dinput8.dll=n,b' %command%` as the command. For SCU, enter `WINEDLLOVERRIDES='d3d11.dll=n,b' %command%` as the command.
 
 ## Troubleshooting
 Hope you solve your issue.
