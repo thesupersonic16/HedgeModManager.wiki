@@ -58,7 +58,7 @@ _Alternatively, this is what that kind of mod would look like for Puyo Puyo Tetr
 <br>
 
 ### Append Archive / Work Folder
-_***Note: This feature is currently exclusive to Sonic Generations. There are plans to add Sonic Lost World support in the future.**_
+_***Note: The work folder feature is currently exclusive to Sonic Generations. There are plans to add Sonic Lost World support in the future.**_
 
 HE1ML includes support for **`append archives`** and a **`work folder`** - these can contain the files that you specifically modified.
 
