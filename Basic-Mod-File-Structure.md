@@ -151,11 +151,11 @@ IncludeDirCount=1 ;Amount of includes, if unsure keep at 1
 
 **`IncludeDirCount`** - Specifies how many folders will be included with your mod.
 
-**`Depends#`** - Specifies a dependency required for the mod, where `#` is replaced with a numerical value. The required formatting is `ID|Mod Name|Version|Mod URL`. `Version` can be omitted if the mod doesn't require a specific version of a dependency. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
+**`Depends#`** - Specifies a dependency required for the mod, where `#` is replaced with a numerical value. The required formatting is `ID|Mod Name|Mod URL|Version`. `Version` can be omitted if the mod doesn't require a specific version of a dependency, but it must use version formatting (ex. `1.2` or `1.2.3`). This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
 
 Example:
 ```ini
-Depends0="A979D4|Direct3D 9 Ex|https://gamebanana.com/mods/50770|" ;ID|Mod Name|Mod URL
+Depends0="A979D4|Direct3D 9 Ex|https://gamebanana.com/mods/50770|" ;ID|Mod Name|Mod URL|Version
 Depends1="FF125998|Better FxPipeline|https://gamebanana.com/mods/50765|"
 DependsCount=2 ;Amount of dependencies, if unsure keep at 0
 ```
