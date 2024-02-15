@@ -58,7 +58,7 @@ _Alternatively, this is what that kind of mod would look like for Puyo Puyo Tetr
 <br>
 
 ### Append Archive / Work Folder
-_***Note: The work folder feature is currently exclusive to Sonic Generations. There are plans to add Sonic Lost World support in the future.**_
+>_**Note:** The work folder feature is currently exclusive to Sonic Generations. There are plans to add Sonic Lost World support in the future._
 
 HE1ML includes support for **`append archives`** and a **`work folder`** - these can contain the files that you specifically modified.
 
@@ -139,7 +139,9 @@ Example:
 
 **`ID`** - A unique identifier for your mod. If one doesn't exist, Hedge Mod Manager will generate one for you. This is used for identification with certain codes _(via the HMM library)_ and for dependencies, so it's recommended to not change it once it has been set.
 
-**IncludeDir#** Specifies which folders the mod loader will load for your mod. The base of the path is your mod folder. For most mods, this must point to the folder with the `disk` folder. If it's the root of your mod folder **YOU MUST USE** `.` like `IncludeDir0="."` for example. Getting this wrong will result in your mod **NOT** loading. This uses zero-index numbering, so the first one is `IncludeDir0` as opposed to `IncludeDir1`.
+**`IncludeDir#`** - Specifies which folders the mod loader will load for your mod, where `#` is replaced with a numerical value. This uses zero-index numbering, so the first one is `IncludeDir0` as opposed to `IncludeDir1`.
+>**Note:** This must point to the folder containing a `disk` folder. By default, this is typically the root of the mod folder, and as such it **MUST USE** "`.`" as the value. _(Example: `IncludeDir0="."`)_\
+Getting this wrong will result in your mod **NOT** loading.
 
 Example:
 ```ini
@@ -149,13 +151,13 @@ IncludeDirCount=1 ;Amount of includes, if unsure keep at 1
 
 **`IncludeDirCount`** - Specifies how many folders will be included with your mod.
 
-**Depends#** Specifies a dependency required for the mod. The formatting is `ID|Mod Name|Version|Mod URL`. The `version` can be omitted if the mod doesn't require a specific version of a dependency. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
+**`Depends#`** - Specifies a dependency required for the mod, where `#` is replaced with a numerical value. The required formatting is `ID|Mod Name|Version|Mod URL`. `Version` can be omitted if the mod doesn't require a specific version of a dependency. This uses zero-index numbering, so the first one is `Depends0` as opposed to `Depends1`.
 
 Example:
 ```ini
-Depends0="A979D4|Direct3D 9 Ex|https://gamebanana.com/mods/50770|"
+Depends0="A979D4|Direct3D 9 Ex|https://gamebanana.com/mods/50770|" ;ID|Mod Name|Mod URL
 Depends1="FF125998|Better FxPipeline|https://gamebanana.com/mods/50765|"
-DependsCount=2
+DependsCount=2 ;Amount of dependencies, if unsure keep at 0
 ```
 
 **`DependsCount`** - Specifies how many dependencies the mod requires.
@@ -179,13 +181,17 @@ DependsCount=2
 **`Description`** - A description of your mod that is shown in the description window in the manager.
 Typing "`\n`" in this value will indicate a new line within the manager, **which should be done to keep your mods loadable!**
 
-**`Date`** - The date the mod was originally created as shown in the manager.
+**`Date`** - The date the mod was created as shown in the manager.
 
-**`Author`** - The author(s) of the mod. **You can include multiple authors in this value!** Simply separate the authors via a space, followed by an ampersand, and another space. (Like this: "Radfordhound & Gotta Play Fast") They will be loaded as separate authors within the manager, allowing you to link to them separately.
+**`Author`** - The author(s) of the mod.
+>**Note:** You can include multiple authors in this value by separating them with `" & "` _(without the quotes)_. They'll load as separate authors within the manager, allowing you to link to them separately.\
+_Example: `"Radfordhound & Gotta Play Fast"`_ 
 
-**`AuthorURL`** - The URL(s) to the author(s) of the mod. (Such as websites, YouTube channels, and social media accounts.) **You can include multiple authors in this value!** Simply separate the authors' URLs via a space, followed by an ampersand, and another space. _(Like this: "https://www.youtube.com/user/Radfordhound & https://www.youtube.com/channel/UCZfOGBkXRKICFozWU5bE0Xg")_ They will be loaded as separate URLs within the manager and automatically linked with the data contained in the "Author" value, allowing you to link to them separately.
+**`AuthorURL`** - The URL(s) to the author(s) of the mod. (Such as websites, YouTube channels, and social media accounts.)
+>**Note:** You can include multiple URLs in this value by separating them with `" & "` _(without the quotes)_. They'll load as separate URLs within the manager, automatically linking with the data contained in the "Author" value\
+_Example: `"https://www.youtube.com/user/Radfordhound & https://www.youtube.com/channel/UCZfOGBkXRKICFozWU5bE0Xg"`_
 
 **`URL`** The URL of the mod (aka mod homepages/threads/release videos).
 
-There are many other values that can be used in a mod.ini file, many of which are already being used in several mods. So keep an eye out for them in other released mods!
+Many other values can be used in a mod.ini file, plenty of which are already being used in several mods. Keep an eye out for them in other released mods!
 </details>
