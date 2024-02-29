@@ -84,7 +84,7 @@ Notes:
 - One way to create symlinks is using the `Link Here` option
 
 ### Method 3: Extracting dependencies from an archive
-[windows.7z](https://cdn.discordapp.com/attachments/417175057673224204/1122050506462855249/windows.7z)
+[windows.7z](https://files.gamebanana.com/bitpit/windows.7z)
 
 This method works by manually copying over the required libraries from another system.
 
