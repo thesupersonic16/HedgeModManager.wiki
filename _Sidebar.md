@@ -6,6 +6,7 @@
 - Codes
   - [Getting Started](https://github.com/hedge-dev/HMMCodes/wiki/Codes#getting-started)
 - Misc
+  - [Running on Linux (Bottles)](https://github.com/thesupersonic16/HedgeModManager/wiki/Running-on-Linux-(Bottles))
   - [Running on Linux (Wine)](https://github.com/thesupersonic16/HedgeModManager/wiki/Running-on-Linux-(Wine))
   - [Localisation](https://github.com/thesupersonic16/HedgeModManager/wiki/Localisation)
   - [Custom OneClick install Setup](https://github.com/thesupersonic16/HedgeModManager/wiki/Create-a-custom-JSON-script-for-self-hosted-OneClick-install)
