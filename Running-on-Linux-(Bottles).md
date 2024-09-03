@@ -95,7 +95,7 @@ If set up correctly Hedge Mod Manager should autoconfigure the games to work wit
 #### 32-bit (Sonic Generations and Sonic Lost World)
 Make sure the version of Proton contains Mono.
 
-#### 32-bit (Sonic Forces and newer)
+#### 64-bit (Sonic Forces and newer)
 At the time of writing, Mono is not compatible, because of this you will need to install .NET Framework. There are multiple ways of doing this.
 - Symbolic linking from HedgeModManager bottle
   - Locate the bottle prefix's C drive.
