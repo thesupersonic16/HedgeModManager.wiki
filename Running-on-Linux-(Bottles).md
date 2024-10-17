@@ -83,7 +83,7 @@ This can be caused by many things. Try updating your runner.
 
 
 ### Game launchers to menu but the mod loader does not do anything
-If set up correctly Hedge Mod Manager should autoconfigure the games to load the modloader. If this does not work, you can manually instruct Proton to do so.
+If set up correctly Hedge Mod Manager should autoconfigure the games to load the modloader. If this does not work, you can manually instruct Proton to do so by changing the game's launch arguments using Steam to `WINEDLLOVERRIDES="dinput8.dll=n,b" %command%` (change `dinput8` to `d3d11` for Sonic Forces and Sonic Colours Ultimate).
 
 Before manually changing overrides, first you should check if the modloader is installed and loaded by checking if the button on the right in the "Settings" tab says "Uninstall Mod Loader" and not "Install Mod Loader". If its not installed, press the install button.
 If it is installed and still isn't loading any mods, enable the option "Enable debug console" then start the game, if you see a console window, the modloader is installed and loaded.
