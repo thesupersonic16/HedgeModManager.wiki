@@ -30,6 +30,7 @@ Mods designed for Hedge Mod Manager need to come in the form of folders that con
   - All your modified files/folders from the root of the raw folder in their raw form.
 - **A `Sonic1/2/3k/CDu` folder** _(for Sonic Origins)_
   - All your modified files/folders from the RSDK file of the respective game in their raw form.
+- All your modified files/folders from the root of Unleashed Recompiled's game/update/dlc folders in their raw form.
 
 So long as the structure of your mod remains in this format, virtually any file in the game can be modified and released as part of your mod.
 
@@ -55,12 +56,20 @@ _Alternatively, this is what that kind of mod would look like for Puyo Puyo Tetr
 │  │  │  └ ui_cutin_4p_son.pac
 └ mod.ini
 ```
+
+_And this is what that kind of mod would look like for Unleashed Recompiled:_
+```bash
+📁ModFolder
+├ Sonic.ar.00
+├ Sonic.arl
+└ mod.ini
+```
 <br>
 
 ### Append Archive / Work Folder
 >_**Note:** The work folder feature is currently exclusive to Sonic Generations. There are plans to add Sonic Lost World support in the future._
 
-HE1ML includes support for **`append archives`** and a **`work folder`** - these can contain the files that you specifically modified.
+HE1ML and Unleashed Recompiled include support for **`append archives`** and a **`work folder`** - these can contain the files that you specifically modified.
 
 - The **Work folder** is intended to be utilized during mod development for loading raw files, eliminating the need for repacking.
 - An **Append archive** is intended to be utilized when releasing and publishing mods, they should contain only the files you added or modified. Adding a **`+`** before the file name signifies that it is an append archive.
@@ -76,8 +85,7 @@ _Example work folder structure:_
 └ mod.ini
 ```
 
-
-_Example folder structure for using append archives:_
+_Example folder structure for using append archives with Sonic Generations:_
 ```bash
 📁ModFolder
 ├ 📁disk
@@ -86,11 +94,7 @@ _Example folder structure for using append archives:_
 │  │  └ +Sonic.arl
 └ mod.ini
 ```
-
-
 <br>
-
-
 
 ## mod.ini file
 The mod.ini file is a mod configuration file that details all the information about your mod, as well as how HE1ML should load the mod.\
