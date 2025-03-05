@@ -67,7 +67,8 @@ _And this is what that kind of mod would look like for Unleashed Recompiled:_
 <br>
 
 ### Append Archive / Work Folder
->_**Note:** The work folder feature is currently exclusive to Sonic Generations. There are plans to add Sonic Lost World support in the future._
+> [!NOTE]
+> The work folder feature is currently exclusive to Sonic Generations and Unleashed Recompiled. There are plans to add Sonic Lost World support in the future.
 
 HE1ML and Unleashed Recompiled include support for **`append archives`** and a **`work folder`** - these can contain the files that you specifically modified.
 
